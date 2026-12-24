@@ -20,6 +20,7 @@ optimizer:
   lr_scheduler: constant
   skill_update_mode: patch
   use_slow_update: true
+  slow_update_gate_with_selection: true
   use_meta_skill: true
 
 evaluation:
